@@ -1,0 +1,17 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/56b40bd9-2680-416f-a32a-4566174adbaa/3063c34e-4f2f-42ca-a51f-15c3a5a3ad31",
+  "projectIri": "c37192cd-20dd-4bcc-8b4d-ef6466ac8999",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://datagov-cz.github.io/cache-slovniku/dublin_core_terms.ttl",
+    "label": {
+      "en": "dublin_core_terms"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
