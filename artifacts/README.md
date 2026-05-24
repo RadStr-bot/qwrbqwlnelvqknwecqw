@@ -1,0 +1,1 @@
+Tento dokument byl vygenerován 24. 5. 2026 22:01:15.
